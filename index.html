@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXUS — Your portal to the next generation of gaming. Discover trending games, explore new worlds, and join the community.">
+  <title>NEXUS | Play Beyond Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient background effects -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="NEXUS home">
+        <span class="brand__icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2L28 9V23L16 30L4 23V9L16 2Z" stroke="url(#logoGrad)" stroke-width="2"/>
+            <path d="M16 8L22 11.5V18.5L16 22L10 18.5V11.5L16 8Z" fill="url(#logoGrad)"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#A855F7"/>
+                <stop offset="1" stop-color="#22D3EE"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand__text">NEX<span class="brand__accent">US</span></span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a class="nav__link active" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#games">Games</a></li>
+          <li><a class="nav__link" href="#features">Why Us</a></li>
+          <li><a class="nav__link" href="#community">Community</a></li>
+        </ul>
+        <a class="btn btn--primary btn--small nav__cta" href="#games">
+          <span>Explore Games</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+        <div class="hero__scanlines"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow">
+            <span class="eyebrow__line"></span>
+            <span>The future of play</span>
+          </p>
+          <h1 class="hero__title">
+            <span class="hero__title-line">PLAY</span>
+            <span class="hero__title-line hero__title-line--gradient">BEYOND</span>
+            <span class="hero__title-line">LIMITS</span>
+          </h1>
+          <p class="hero__lead">
+            Discover worlds that push imagination to the edge. NEXUS brings you the most
+            electrifying games, curated for players who demand more.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#games">
+              <span>Browse Games</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#features">
+              <span class="btn__play" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7V5z"/></svg>
+              </span>
+              <span>Learn More</span>
+            </a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__value" data-count="500">0</span><span class="stat__suffix">+</span>
+              <span class="stat__label">Games</span>
+            </div>
+            <div class="stat__divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat__value" data-count="2">0</span><span class="stat__suffix">M+</span>
+              <span class="stat__label">Players</span>
+            </div>
+            <div class="stat__divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat__value" data-count="99">0</span><span class="stat__suffix">%</span>
+              <span class="stat__label">Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-card">
+            <div class="hero-card__frame">
+              <div class="hero-card__badge">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>Trending Now</span>
+              </div>
+              <img class="hero-card__img" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop" alt="Gamer setup with neon lighting and a futuristic atmosphere" width="1200" height="800" fetchpriority="high">
+              <div class="hero-card__overlay"></div>
+              <div class="hero-card__info">
+                <p class="hero-card__tag">Featured</p>
+                <h2 class="hero-card__title">Cyber Realm</h2>
+                <p class="hero-card__meta">Action RPG &bull; 2026</p>
+              </div>
+            </div>
+            <div class="hero-card__float hero-card__float--rating">
+              <div class="float-icon float-icon--star" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.57 6.1 21.68l1.13-6.58L2.45 10.44l6.6-.96L12 3.5z"/></svg>
+              </div>
+              <div>
+                <p class="float-label">Player Rating</p>
+                <p class="float-value">9.8 <span class="float-muted">/ 10</span></p>
+              </div>
+            </div>
+            <div class="hero-card__float hero-card__float--players">
+              <div class="float-avatars" aria-hidden="true">
+                <span class="float-avatar" style="background-image:url('https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=100&auto=format&fit=crop')"></span>
+                <span class="float-avatar" style="background-image:url('https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=100&auto=format&fit=crop')"></span>
+                <span class="float-avatar" style="background-image:url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=100&auto=format&fit=crop')"></span>
+              </div>
+              <div>
+                <p class="float-label">Online Now</p>
+                <p class="float-value">24.5K</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#games" aria-label="Scroll to games section">
+        <span class="hero__scroll-mouse"><span class="hero__scroll-wheel"></span></span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item"><span class="marquee__dot"></span>ACTION</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>RPG</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>STRATEGY</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>RACING</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>ADVENTURE</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>ESPORTS</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>SIMULATION</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>ACTION</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>RPG</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>STRATEGY</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>RACING</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>ADVENTURE</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>ESPORTS</span>
+        <span class="marquee__item"><span class="marquee__dot"></span>SIMULATION</span>
+      </div>
+    </div>
+
+    <!-- Games Section -->
+    <section class="section section--games" id="games">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line"></span><span>Game Library</span></p>
+            <h2 class="section__title">Featured <span class="text-gradient">Games</span></h2>
+            <p class="section__lead">Hand-picked titles that define the next era of gaming. Pick your world.</p>
+          </div>
+          <div class="filters" aria-label="Filter games">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="action">Action</button>
+            <button class="filter-btn" data-filter="rpg">RPG</button>
+            <button class="filter-btn" data-filter="racing">Racing</button>
+            <button class="filter-btn" data-filter="strategy">Strategy</button>
+          </div>
+        </div>
+
+        <div class="games-grid" id="games-grid">
+          <!-- Card 1 -->
+          <article class="game-card reveal" data-category="action">
+            <div class="game-card__media">
+              <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=900&auto=format&fit=crop" alt="Cyberpunk warrior in a neon-lit city" loading="lazy" width="900" height="600">
+              <div class="game-card__overlay">
+                <button class="game-card__play" aria-label="View Neon Rebellion details" data-game="Neon Rebellion">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7V5z"/></svg>
+                </button>
+              </div>
+              <span class="game-card__badge game-card__badge--hot">Hot</span>
+              <span class="game-card__genre">Action</span>
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__top">
+                <h3 class="game-card__title">Neon Rebellion</h3>
+                <div class="game-card__rating" aria-label="Rating 9.6 out of 10">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.57 6.1 21.68l1.13-6.58L2.45 10.44l6.6-.96L12 3.5z"/></svg>
+                  <span>9.6</span>
+                </div>
+              </div>
+              <p class="game-card__desc">Fight through a dystopian megacity where every choice rewrites the future.</p>
+              <div class="game-card__footer">
+                <div class="game-card__platforms" aria-label="Platforms">
+                  <span class="platform" title="PC">PC</span>
+                  <span class="platform" title="Console">PS5</span>
+                  <span class="platform" title="Xbox">XSX</span>
+                </div>
+                <span class="game-card__price">Free to Play</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="game-card reveal" data-category="rpg">
+            <div class="game-card__media">
+              <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=900&auto=format&fit=crop" alt="Mystical fantasy landscape with dramatic lighting" loading="lazy" width="900" height="600">
+              <div class="game-card__overlay">
+                <button class="game-card__play" aria-label="View Ashen Kingdom details" data-game="Ashen Kingdom">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7V5z"/></svg>
+                </button>
+              </div>
+              <span class="game-card__badge game-card__badge--new">New</span>
+              <span class="game-card__genre">RPG</span>
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__top">
+                <h3 class="game-card__title">Ashen Kingdom</h3>
+                <div class="game-card__rating" aria-label="Rating 9.8 out of 10">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.57 6.1 21.68l1.13-6.58L2.45 10.44l6.6-.96L12 3.5z"/></svg>
+                  <span>9.8</span>
+                </div>
+              </div>
+              <p class="game-card__desc">Forge your legend in a vast open world of ancient magic and forgotten gods.</p>
+              <div class="game-card__footer">
+                <div class="game-card__platforms" aria-label="Platforms">
+                  <span class="platform" title="PC">PC</span>
+                  <span class="platform" title="Console">PS5</span>
+                </div>
+                <span class="game-card__price">$59.99</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="game-card reveal" data-category="racing">
+            <div class="game-card__media">
+              <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=900&auto=format&fit=crop" alt="Sleek sports car on a dark road with dramatic lighting" loading="lazy" width="900" height="600">
+              <div class="game-card__overlay">
+                <button class="game-card__play" aria-label="View Velocity X details" data-game="Velocity X">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7V5z"/></svg>
+                </button>
+              </div>
+              <span class="game-card__badge game-card__badge--top">Top Rated</span>
+              <span class="game-card__genre">Racing</span>
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__top">
+                <h3 class="game-card__title">Velocity X</h3>
+                <div class="game-card__rating" aria-label="Rating 9.4 out of 10">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.57 6.1 21.68l1.13-6.58L2.45 10.44l6.6-.96L12 3.5z"/></svg>
+                  <span>9.4</span>
+                </div>
+              </div>
+              <p class="game-card__desc">Push the limits of speed in hyper-realistic races across stunning global tracks.</p>
+              <div class="game-card__footer">
+                <div class="game-card__platforms" aria-label="Platforms">
+                  <span class="platform" title="PC">PC</span>
+                  <span class="platform" title="Console">PS5</span>
+                  <span class="platform" title="Xbox">XSX</span>
+                </div>
+                <span class="game-card__price">$49.99</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="game-card reveal" data-category="strategy">
+            <div class="game-card__media">
+              <img src="https://images.unsplash.com/photo-1614732414444-096e5f1122d5?q=80&w=900&auto=format&fit=crop" alt="Planet and space scene evoking a cosmic strategy setting" loading="lazy" width="900" height="600">
+              <div class="game-card__overlay">
+                <button class="game-card__play" aria-label="View Star Command details" data-game="Star Command">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7V5z"/></svg>
+                </button>
+              </div>
+              <span class="game-card__badge game-card__badge--new">New</span>
+              <span class="game-card__genre">Strategy</span>
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__top">
+                <h3 class="game-card__title">Star Command</h3>
+                <div class="game-card__rating" aria-label="Rating 9.2 out of 10">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.57 6.1 21.68l1.13-6.58L2.45 10.44l6.6-.96L12 3.5z"/></svg>
+                  <span>9.2</span>
+                </div>
+              </div>
+              <p class="game-card__desc">Build your fleet, conquer galaxies, and outsmart rivals in deep tactical warfare.</p>
+              <div class="game-card__footer">
+                <div class="game-card__platforms" aria-label="Platforms">
+                  <span class="platform" title="PC">PC</span>
+                </div>
+                <span class="game-card__price">$39.99</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="game-card reveal" data-category="action">
+            <div class="game-card__media">
+              <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=900&auto=format&fit=crop" alt="Game controller in dramatic dark lighting" loading="lazy" width="900" height="600">
+              <div class="game-card__overlay">
+                <button class="game-card__play" aria-label="View Shadow Protocol details" data-game="Shadow Protocol">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7V5z"/></svg>
+                </button>
+              </div>
+              <span class="game-card__badge game-card__badge--hot">Hot</span>
+              <span class="game-card__genre">Action</span>
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__top">
+                <h3 class="game-card__title">Shadow Protocol</h3>
+                <div class="game-card__rating" aria-label="Rating 9.1 out of 10">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.57 6.1 21.68l1.13-6.58L2.45 10.44l6.6-.96L12 3.5z"/></svg>
+                  <span>9.1</span>
+                </div>
+              </div>
+              <p class="game-card__desc">Infiltrate, adapt, and survive in a high-stakes tactical shooter with stealth at its core.</p>
+              <div class="game-card__footer">
+                <div class="game-card__platforms" aria-label="Platforms">
+                  <span class="platform" title="PC">PC</span>
+                  <span class="platform" title="Xbox">XSX</span>
+                </div>
+                <span class="game-card__price">$44.99</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="game-card reveal" data-category="rpg">
+            <div class="game-card__media">
+              <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=900&auto=format&fit=crop" alt="Dramatic night sky with sparks evoking a fantasy world" loading="lazy" width="900" height="600">
+              <div class="game-card__overlay">
+                <button class="game-card__play" aria-label="View Eclipse: Origins details" data-game="Eclipse: Origins">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7V5z"/></svg>
+                </button>
+              </div>
+              <span class="game-card__badge game-card__badge--top">Top Rated</span>
+              <span class="game-card__genre">RPG</span>
+            </div>
+            <div class="game-card__body">
+              <div class="game-card__top">
+                <h3 class="game-card__title">Eclipse: Origins</h3>
+                <div class="game-card__rating" aria-label="Rating 9.7 out of 10">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.95 5.98 6.6.96-4.78 4.66 1.13 6.58L12 18.57 6.1 21.68l1.13-6.58L2.45 10.44l6.6-.96L12 3.5z"/></svg>
+                  <span>9.7</span>
+                </div>
+              </div>
+              <p class="game-card__desc">Unravel a cosmic mystery in a story-driven RPG where light and shadow collide.</p>
+              <div class="game-card__footer">
+                <div class="game-card__platforms" aria-label="Platforms">
+                  <span class="platform" title="PC">PC</span>
+                  <span class="platform" title="Console">PS5</span>
+                </div>
+                <span class="game-card__price">$54.99</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="games-empty" id="games-empty" aria-live="polite">No games found in this category.</p>
+      </div>
+    </section>
+
+    <!-- Features / Why Us -->
+    <section class="section section--features" id="features">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span><span>Why Nexus</span><span class="eyebrow__line"></span></p>
+          <h2 class="section__title">Built for <span class="text-gradient">True Gamers</span></h2>
+          <p class="section__lead">More than a platform. It's a home for players who live for the game.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M13 3L4 14h7l-1 7 9-11h-7l1-7z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Lightning Fast</h3>
+            <p class="feature-card__text">Optimized performance and instant access so you spend less time waiting and more time playing.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Secure & Trusted</h3>
+            <p class="feature-card__text">A safe environment with curated titles and a community you can count on.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Vibrant Community</h3>
+            <p class="feature-card__text">Connect with millions of players, share moments, and team up for your next adventure.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Fresh Drops</h3>
+            <p class="feature-card__text">New games and updates every week, hand-picked to keep your library exciting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase / Banner -->
+    <section class="showcase">
+      <div class="showcase__bg">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1600&auto=format&fit=crop" alt="" loading="lazy" width="1600" height="900" aria-hidden="true">
+        <div class="showcase__overlay"></div>
+      </div>
+      <div class="container showcase__inner">
+        <div class="showcase__content reveal">
+          <p class="eyebrow"><span class="eyebrow__line"></span><span>Step inside</span></p>
+          <h2 class="showcase__title">Your next adventure <span class="text-gradient">starts here</span></h2>
+          <p class="showcase__text">From indie gems to blockbuster worlds, NEXUS is where players discover what's next. Dive in and experience gaming without boundaries.</p>
+          <div class="showcase__actions">
+            <a class="btn btn--primary" href="#community">
+              <span>Join the Community</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="showcase__stats reveal">
+          <div class="showcase-stat">
+            <span class="showcase-stat__value">120+</span>
+            <span class="showcase-stat__label">New releases yearly</span>
+          </div>
+          <div class="showcase-stat">
+            <span class="showcase-stat__value">24/7</span>
+            <span class="showcase-stat__label">Live support</span>
+          </div>
+          <div class="showcase-stat">
+            <span class="showcase-stat__value">4.9★</span>
+            <span class="showcase-stat__label">Community rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community / Newsletter -->
+    <section class="section section--community" id="community">
+      <div class="container">
+        <div class="community-card reveal">
+          <div class="community-card__glow" aria-hidden="true"></div>
+          <div class="community-card__content">
+            <p class="eyebrow"><span class="eyebrow__line"></span><span>Join the squad</span></p>
+            <h2 class="section__title">Stay ahead of <span class="text-gradient">the game</span></h2>
+            <p class="section__lead">Get exclusive drops, early access, and news delivered straight to your inbox. No spam, just the good stuff.</p>
+            <form class="newsletter" id="newsletter-form" novalidate>
+              <label class="sr-only" for="email">Email address</label>
+              <div class="newsletter__field">
+                <span class="newsletter__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.8"/></svg>
+                </span>
+                <input class="newsletter__input" type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+                <button class="btn btn--primary newsletter__btn" type="submit">
+                  <span>Subscribe</span>
+                </button>
+              </div>
+              <p class="newsletter__note" id="newsletter-note" aria-live="polite">Join 50,000+ players already in the loop.</p>
+            </form>
+          </div>
+          <div class="community-card__visual" aria-hidden="true">
+            <div class="community-orbit">
+              <div class="community-orbit__ring community-orbit__ring--1"></div>
+              <div class="community-orbit__ring community-orbit__ring--2"></div>
+              <div class="community-orbit__core">
+                <svg width="56" height="56" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 2L28 9V23L16 30L4 23V9L16 2Z" stroke="url(#logoGrad2)" stroke-width="1.5"/>
+                  <path d="M16 8L22 11.5V18.5L16 22L10 18.5V11.5L16 8Z" fill="url(#logoGrad2)"/>
+                  <defs>
+                    <linearGradient id="logoGrad2" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#A855F7"/>
+                      <stop offset="1" stop-color="#22D3EE"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+              <span class="community-orbit__dot community-orbit__dot--1"></span>
+              <span class="community-orbit__dot community-orbit__dot--2"></span>
+              <span class="community-orbit__dot community-orbit__dot--3"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="#home" aria-label="NEXUS home">
+            <span class="brand__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 2L28 9V23L16 30L4 23V9L16 2Z" stroke="url(#logoGrad3)" stroke-width="2"/>
+                <path d="M16 8L22 11.5V18.5L16 22L10 18.5V11.5L16 8Z" fill="url(#logoGrad3)"/>
+                <defs>
+                  <linearGradient id="logoGrad3" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#A855F7"/>
+                    <stop offset="1" stop-color="#22D3EE"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand__text">NEX<span class="brand__accent">US</span></span>
+          </a>
+          <p class="footer__tagline">Your portal to the next generation of gaming. Play beyond limits.</p>
+          <div class="footer__socials">
+            <a class="social-link" href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a class="social-link" href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.twitch.tv" target="_blank" rel="noopener noreferrer" aria-label="Twitch">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__nav">
+          <div class="footer__col">
+            <h3 class="footer__heading">Platform</h3>
+            <ul class="footer__links">
+              <li><a href="#games">Games</a></li>
+              <li><a href="#features">Why Nexus</a></li>
+              <li><a href="#community">Community</a></li>
+              <li><a href="#home">Home</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__heading">Support</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__placeholder" data-msg="Help Center coming soon.">Help Center</a></li>
+              <li><a href="#" class="footer__placeholder" data-msg="FAQ coming soon.">FAQ</a></li>
+              <li><a href="#" class="footer__placeholder" data-msg="Contact page coming soon.">Contact</a></li>
+              <li><a href="#" class="footer__placeholder" data-msg="System status: All systems operational.">Status</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__heading">Company</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__placeholder" data-msg="About page coming soon.">About</a></li>
+              <li><a href="#" class="footer__placeholder" data-msg="Careers page coming soon.">Careers</a></li>
+              <li><a href="#" class="footer__placeholder" data-msg="Press kit coming soon.">Press</a></li>
+              <li><a href="#" class="footer__placeholder" data-msg="Privacy policy coming soon.">Privacy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="footer-year"></span> NEXUS. All rights reserved.</p>
+        <p class="footer__note">Crafted for gamers, by gamers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- Modal -->
+  <div class="modal" id="game-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" id="modal-close" aria-label="Close dialog">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <p class="modal__eyebrow">Game Preview</p>
+      <h3 class="modal__title" id="modal-title">Game Title</h3>
+      <p class="modal__text" id="modal-text">Details coming soon.</p>
+      <div class="modal__meta" id="modal-meta"></div>
+      <div class="modal__actions">
+        <a class="btn btn--primary" href="#community" id="modal-cta">
+          <span>Get notified</span>
+        </a>
+        <button class="btn btn--ghost" id="modal-dismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
